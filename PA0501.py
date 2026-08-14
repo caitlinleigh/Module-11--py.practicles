@@ -4,9 +4,6 @@ else
 print(student_name, "has failed")
 """
 
-
-
-
 student_name = input("Enter student name: ")
 mark = int(input("Enter student mark: ")) # 1. input() returns a string, so mark must be converted to an integer before comparing it with 50.
 
