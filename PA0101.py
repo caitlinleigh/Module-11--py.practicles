@@ -24,24 +24,40 @@ print("database mark:" , database_mark)
 print("web development mark:" , web_development_mark)
 print("registration fee:" , registration_fee)
 
-#Displaying data type 
-print(type(student_number))
-print(type(student_name))
-print(type(student_surname))
-print(type(student_age))
-print(type(course_name))
-print(type(full_time_student))
-print(type(programming_mark))
-print(type(database_mark))
-print(type(web_development_mark))
-print(type(registration_fee))
 
-#Converting one string value to an variable 
-age_string ="20"
-converted_age = int(age_string)
+#Jion the student's name and surname 
+full_name = student_name + "" + student_surname
+print("Full Name:" , full_name)
 
-print("Age is a string:" ,age_string)
-print(type(age_string))
+#Covert the course name to uppercase 
+course_name =course_name.upper()
+print("Course Name (Uppercase):" , course_upper)
 
-print("Converted age:" , converted_age)
-print(type(converted_age))
+#Display the number of characters in the students  full name 
+print("Number of characters in the full name:" , len(full_name))
+
+#Round the registration fee to two decimal places
+rounded_fee = rounded(registration_fee, 2)
+print("Registration Fee:", rounded_fee)
+
+# Convert ,arks entered as strings into floating-point numbers 
+programming_mark = float(programming_mark)
+database_mark = float(database_mark)
+web_development_mark = float(web_development_mark)
+
+print("Programming Mark:" , programming_mark)
+print("Database Mark:" , database_mark)
+print("Web Development Mark:" , web_development_mark)
+
+#Displaying the students full information using a f-string 
+print(f"""
+Student Number: {student_number}
+full Name: {full_name}
+Age: {student_age}
+Course: {course_name}
+Full time student: {full_time_student}
+Programming Mark: {programming_mark}
+Database Mark: {database_mark}
+Web Development Mark: {web_development_mark}
+Registration Fee: R{rounded_fee:.2f}
+""")
